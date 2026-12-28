@@ -1,4 +1,4 @@
-Data Science at UC Berkeley, with an Applied Math concentration and a minor in Computer Science. I build applied AI systems, especially LLM agents and search.
+Data Science at UC Berkeley (Applied Math concentration, CS minor). I build applied AI systems, especially LLM agents and search.
 
 [Website](https://aryamankukal.com/) | [LinkedIn](https://www.linkedin.com/in/aryaman-kukal-2192581a9/) | aryamankukal [at] berkeley [dot] edu
 
