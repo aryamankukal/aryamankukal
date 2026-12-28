@@ -1,4 +1,4 @@
-Data Science at UC Berkeley, with a minor in Computer Science. I build backend systems, search, and LLM products.
+Data Science at UC Berkeley, with a minor in Computer Science. I build applied AI systems, especially LLM agents and search.
 
 [Website](https://aryamankukal.com/) | [LinkedIn](https://www.linkedin.com/in/aryaman-kukal-2192581a9/) | aryamankukal [at] berkeley [dot] edu
 
